@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>New Year Message | VAISHNAVI MANDEM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  min-height: 100vh;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+  margin: 0;
+  padding: 0;
+  background: #000;
+  color: #fff;
+  font-family: 'Fredoka', cursive, sans-serif;
+  overflow-x: hidden;
+  animation: bgShift 12s infinite alternate ease-in-out;
+}
+@keyframes bgShift {
+  0% { background-position: left top; }
+  100% { background-position: right bottom; }
+}
+.box {
+  width: 90%;
+  max-width: 450px;
+  margin: 60px auto;
+  background: #111;
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px solid #d4af37;
+  box-shadow: 0 6px 20px rgba(212,175,55,0.45);
+  text-align: center;
+  animation: fadeIn 2s ease-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+h1 {
+  font-size: 28px;
+  color: #d4af37;
+  animation: heartbeat 2s infinite ease-in-out;
+}
+@keyframes heartbeat {
+  0% { transform: scale(1); text-shadow: 0 0 10px #8a6d1d; }
+  50% { transform: scale(1.08); text-shadow: 0 0 25px #d4af37; }
+  100% { transform: scale(1); text-shadow: 0 0 10px #8a6d1d; }
+}
+input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+  font-size: 16px;
+}
+button {
+  box-sizing: border-box;
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #d4af37;
+  color: #000;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+button:hover {
+  background: #f0d060;
+}
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+.return-msg {
+  text-align: center;
+  margin: 30px auto;
+  font-size: 14px;
+  color: #d4af37;
+  opacity: 0.8;
+  width: 90%;
+}
+.sign { margin-top: 24px; padding-top: 16px; border-top: 1px solid #d4af37; color: #d4af37; }
+.sign b { font-size: 20px; letter-spacing: 1px; }
+.fun { font-size: 13px; opacity: 0.8; }
+</style>
+</head>
+<body>
+
+<!-- Login Box -->
+<div class="box" id="loginBox">
+  <h1>Welcome</h1>
+  <p>Enter your name to receive your New Year message</p>
+  <input type="text" id="username" placeholder="Your Name">
+  <button onclick="showMessage()">Continue</button>
+</div>
+
+<!-- Message Box -->
+<div class="box" id="messageBox" style="display:none;">
+  <h1> 🎉❤️ Happy New Year ❤️🎉</h1>
+  <p id="personalName"></p>
+  <p>
+    May 2027 fill your life with warmth, peace, happiness, and beautiful surprises. May every sunrise remind you of hope, and every night remind you of strength.🎉
+  </p>
+  <p>
+    Last year may not have gone the way you wished… but this year, everything you dream of will find its way to you. Don’t stop hoping. And whenever you feel alone or feel like sharing something… remember — I’m here, waiting for your call.😊
+  </p>
+  <p>Wishing you a bright, emotional, and beautiful New Year.</p>
+  <p class="sign">Sent by<br><b>VAISHNAVI MANDEM</b></p>
+  <p class="fun">Side effects may include smiling and confusion 🤣</p>
+</div>
+
+<!-- Simple Return Message -->
+<div class="return-msg">
+  — Thank you for being here. Your presence means more than you know. —
+</div>
+
+<script>
+function showMessage() {
+  let name = document.getElementById("username").value;
+  if(name.trim() === "") {
+    alert("Please enter your name");
+    return;
+  }
+  document.getElementById("loginBox").style.display = "none";
+  document.getElementById("messageBox").style.display = "block";
+  document.getElementById("personalName").textContent = name + ",";
+  document.getElementById("personalName").style.fontWeight = "bold";
+}
+</script>
+
+</body>
+</html>
+
